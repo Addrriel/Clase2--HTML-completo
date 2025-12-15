@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listas</title>
+</head>
+
+<body>
+    <h1>Estas serán las listas</h1>
+
+    <!--Lista desordenada (con puntos)-->
+    <ul>
+        <li>Soy</li>
+        <li>lista</li>
+        <li>desordenada</li>
+    </ul>
+
+    <!--Lista ordenada, enumeramos nuestro contenido (que va de 1, 2, 3, etc)-->
+
+    <ol>
+        <li>Soy</li>
+        <li>lista</li>
+        <li>ordenada</li>
+    </ol>
+    <!--En caso de querer empezar de un número específico, se aplica la propiedad value = x-->
+    <ol>
+        <li value="20">Número</li>
+        <li>Asignado</li>
+    </ol>
+
+    <!--También podemos mezclar las listas-->
+    <ol>
+        <li>
+            Categoria <!--Texto-->
+            <ul> <!--Lista desordenada-->
+                <li>Soy</li><!--Elemento dentro de la lista desordenada-->
+                <li>una</li><!--Elemento dentro de la lista desordenada-->
+                <li>categoria</li><!--Elemento dentro de la lista desordenada-->
+            </ul>
+        </li>
+    </ol>
+    <br>
+    <h1>Aquí vienen las tablas</h1>
+    <h4>Las tablas nos permitiran en un futuro ver un CRUD o simplemente verificar valores como en una tabla común de
+        papel y hoja</h4>
+
+    <!--Para empezar una tabla, debemos primero colocar la etiqueta <table> -->
+    <table>
+        <!--Luego añadiremos el table row, es decir, que insertaremos una fila dentro de nuestra tabla con <tr>-->
+        <tr>
+            <!--Vamos a colocar las cabeceras o mejor dicho los títulos de la tabla con la etiquieta <th> (table header)-->
+            <th>Nombre</th> <!--Encabezado de la tabla-->
+            <th>Apellido</th><!--Encabezado de la tabla-->
+            <th>Edad</th><!--Encabezado de la tabla-->
+            <th>Número Favorito</th><!--Encabezado de la tabla-->
+        </tr>
+
+        <!--Realizamos otra fila-->
+        <tr>
+            <!--Ahora pondremos el contenido de la tabla en base a los títulos de la misma con la etiqueta -->
+            <td>Adriel</td> <!--Datos de la primera fila de respuestas-->
+            <td>Bedoya</td><!--Datos de la primera fila de respuestas-->
+            <td>21</td><!--Datos de la primera fila de respuestas-->
+            <td>1</td><!--Datos de la primera fila de respuestas-->
+        </tr>
+
+        <tr>
+            <td>Alejandro</td> <!--Datos de la segunda fila de respuestas-->
+            <td>Suárez</td><!--Datos de la segunda fila de respuestas-->
+            <td>34</td><!--Datos de la segunda fila de respuestas-->
+            <td>2</td><!--Datos de la segunda fila de respuestas-->
+        </tr>
+    </table>
+
+    <br>
+
+    <!--Vamos añadir un poco de estilos para que parezca una tabla con la propiedad "style"-->
+    <!--No es recomendable poner así en el HTML, porque luego tendremos un archivo CSS donde pondremos nuestros estilos-->
+    <!--Es solo para demostración-->
+    <table style="border: 1px solid blue;">
+
+        <!--Para no colocar una por una, aplicaremos la etiquieta <style>-->
+        <!--Ojo, la propiedad "style" y la etiqueta style no son lo mismo pero realizan la misma función-->
+        <!--La propiedad hace el estilo solo a esa etiqueta, pero la etiqueta puede englobar muchas más o todas-->
+        <style>
+            /*Etiqueta table*/
+            table,
+            /*Etiqueta th*/
+            th,
+            /*Etiqueta td*/
+            td {
+                /*Estilo*/
+                /*Para los comentarios en CSS, se debe colocar el slash y los ateriscos (/) (**) (/) dentro*/
+                border: 1px solid red;
+
+            }
+        </style>
+        <tr>
+            <th>Nombre</th> <!--Encabezado de la tabla-->
+            <th>Apellido</th><!--Encabezado de la tabla-->
+            <th>Edad</th><!--Encabezado de la tabla-->
+            <th>Número Favorito</th><!--Encabezado de la tabla-->
+        </tr>
+
+        <tr>
+            <td>Adriel</td> <!--Datos de la primera fila de respuestas-->
+            <td>Bedoya</td><!--Datos de la primera fila de respuestas-->
+            <td>21</td><!--Datos de la primera fila de respuestas-->
+            <td>1</td><!--Datos de la primera fila de respuestas-->
+        </tr>
+
+        <tr>
+            <td>Alejandro</td> <!--Datos de la segunda fila de respuestas-->
+            <td>Suárez</td><!--Datos de la segunda fila de respuestas-->
+            <td>34</td><!--Datos de la segunda fila de respuestas-->
+            <td>2</td><!--Datos de la segunda fila de respuestas-->
+        </tr>
+    </table>
+
+    <br>
+    <h2>Estructura completa de una tabla</h2>
+    <table>
+        <thead> <!--Le dice al navegador que aquí estarán los encabezados de la tabla-->
+            <tr>
+                <th>Producto</th>
+                <th>Costo</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>1 gallina</td>
+                <td>$12</td>
+            </tr>
+
+            <tr>
+                <td>1 pavo</td>
+                <td>$12</td>
+            </tr>
+        </tbody>
+
+        <!--La etiqueta del tfoot sirve para hacer referencia a un resultado de la tabla en caso que exista-->
+        <!--Puede ser para una factura electrónica, para un programa donde se aumenten productos como este-->
+        <!--Una nota de venta, etc  -->
+        <tfoot>
+            <td></td>
+            <td>Total: $24</td>
+        </tfoot>
+    </table>
+
+    <h2>Primero debes revisar la Estructura HTML</h2>
+    <p>Si no lo haces, no entenderás nada xd</p>
+    <a href="estructura.html">Estructura HTML</a>
+
+    <br>
+    <h2>Proyecto Final</h2>
+    <p>Debes hacer un blog tuyo con lo que aprendiste ahora. Te puse una imagen de referencia en la carpeta img</p>
+    <a href="proyecto.html">Proyecto Final HTML</a>
+
+</body>
+
+</html>
